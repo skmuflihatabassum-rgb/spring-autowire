@@ -1,0 +1,4 @@
+com\college\main\Main.class
+com\college\model\Certification.class
+com\college\config\AppConfig.class
+com\college\model\Student.class
